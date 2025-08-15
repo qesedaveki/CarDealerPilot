@@ -1,0 +1,6 @@
+
+body { font-family: Tahoma; margin: 0; background: #eaeaea; }
+.banner { background: #444; color: #fff; padding: 2rem; text-align: center; }
+section { padding: 2rem; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 10px; border: 1px solid #ccc; }
